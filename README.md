@@ -5,6 +5,9 @@
 ![Debian](https://img.shields.io/badge/Debian-D70A53?style=for-the-badge&logo=debian&logoColor=white)
 
 # Tuberculosis
+
+This repository has been moved here: https://github.com/AndryRafam/medical-imaging/tree/main/Tuberculosis
+
 Computer vision project on classifying X-ray chest: Normal or Tuberculosis. Fine tuning techniques were applied to the pre-trained models: ViT_B_16 (vision transformer) and ResNet50-V2.
 #### The dataset can be downloaded from kaggle: https://www.kaggle.com/tawsifurrahman/tuberculosis-tb-chest-xray-dataset
 
